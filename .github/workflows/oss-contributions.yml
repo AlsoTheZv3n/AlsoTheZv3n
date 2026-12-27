@@ -1,0 +1,60 @@
+# Keeps the "Open Source Contributions" table, the summary line in "About Me" and the
+# merged-PR count in the header in step with the GitHub API. See scripts/update_oss.py.
+name: Open source contributions
+
+on:
+  schedule:
+    - cron: "23 */6 * * *" # four times a day
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/update_oss.py
+      - oss.config.json
+      - .github/workflows/oss-contributions.yml
+  pull_request:
+    paths:
+      - scripts/update_oss.py
+      - oss.config.json
+      - .github/workflows/oss-contributions.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: oss-contributions
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      # A pull request that touches the updater only proves it still works: nothing is written.
+      - name: Dry run against the GitHub API
+        if: github.event_name == 'pull_request'
+        run: python3 scripts/update_oss.py --check > /dev/null
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Refresh README from the GitHub API
+        if: github.event_name != 'pull_request'
+        run: python3 scripts/update_oss.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Commit if something changed
+        if: github.event_name != 'pull_request'
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh open source contributions" -- README.md
+          git pull --rebase
+          git push
