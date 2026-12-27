@@ -7,7 +7,7 @@
 
 <!-- Typing animation -->
 <a href="https://github.com/AlsoTheZv3n">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=1F6FEB&center=true&vCenter=true&width=760&lines=Software+Engineer+%7C+AI+%26+Full-Stack;Java+25+%E2%80%A2+Spring+Boot+%E2%80%A2+FastAPI+%E2%80%A2+React;Self-healing+automation+%26+AI+agents;17+merged+PRs+in+upstream+open+source;Microsoft+Certified%3A+AI-103+%E2%80%A2+AI-300+%E2%80%A2+DP-600" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=1F6FEB&center=true&vCenter=true&width=760&lines=Medical+AI+Engineer+%40+Diktus+AG;Java+25+%E2%80%A2+Spring+Boot+%E2%80%A2+FastAPI+%E2%80%A2+React;Self-healing+automation+%26+AI+agents;24+merged+PRs+in+upstream+open+source;Microsoft+Certified%3A+AI-103+%E2%80%A2+AI-300+%E2%80%A2+DP-600" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -25,6 +25,9 @@
 <a href="https://www.kaggle.com/svenweidenmann">
   <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
 </a>
+<a href="https://www.klarfluss.ch">
+  <img src="https://img.shields.io/badge/Klarfluss-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Klarfluss" />
+</a>
 
 <br/><br/>
 
@@ -36,12 +39,12 @@
 
 ## 🧑‍💻 About Me
 
-- 💼 **Freelance Software Engineer** — building automation and web platforms for Swiss SMEs, from a full operations platform for a taxi company (admin, driver and customer portals, live map, Swiss QR-bill, Stripe incl. TWINT) to AI-assisted workflows for a bakery & café
-- 🤖 Previously at **BeSync AG**, Zurich — first as Automation Engineer, then Frontend & AI Developer: AI agents with **self-healing components** that detect and mitigate issues on their own, a cross-department KPI dashboard, and a SaaS that unifies several systems into one customer view
+- 🩺 **Medical AI Engineer at Diktus AG**, Lucerne — building AI products for medical practices in Switzerland
+- 🌊 **[Klarfluss](https://www.klarfluss.ch)** (self-employed) — automation and web platforms for Swiss SMEs, from a full operations platform for a taxi company (admin, driver and customer portals, live map, Swiss QR-bill, Stripe incl. TWINT) to AI-assisted workflows for a bakery & café
 - 🏗️ Backend depth: **Java 25 / Spring Boot**, **FastAPI**, PostgreSQL + pgvector, Row-Level Security, multi-tenancy
-- 🧬 Side projects in **ML & health tech** — local LLM fine-tuning, MLOps, and evidence-grounded tooling for oncology research
-- 🌍 **17 merged pull requests** in upstream open source — Dify, Webbrain, WorldWideView — with open PRs at Scanpy, Excalidraw and Infisical
-- 🇨🇭 Based in Aargau, Switzerland — open to **AI Engineering** and **Full-Stack** roles as well as freelance projects
+- 🧬 **ML & health tech** — local LLM fine-tuning for clinical dialogue, MLOps for screening models, and evidence-grounded tooling for oncology research
+- 🌍 <!-- OSS_SUMMARY:START -->**24 merged pull requests** in upstream open source — Dify, LongLink, WorldWideView, Webbrain and Warren — with open PRs at Excalidraw, Agno and Infisical<!-- OSS_SUMMARY:END -->
+- 🇨🇭 Based in Aargau, Switzerland
 
 ---
 
@@ -51,13 +54,24 @@
 <tr>
 <td width="50%" valign="top">
 
-### [💳 Receivables & Payment Matching for Swiss SMEs](https://github.com/AlsoTheZv3n/Debitoren--und-Zahlungsabgleich-f-r-Schweizer-KMU)
+### [🩺 Clinical Dialogue Summarizer](https://github.com/AlsoTheZv3n/llm-training-medical-fine-tuning)
 
-Issues **Swiss QR-bills**, matches incoming payments from **camt.054** files automatically and runs a multi-level dunning process — multi-tenant from day one. Modular Spring Modulith backend, Keycloak auth, an API contract checked in CI, and Playwright E2E tests against the full Compose stack.
+QLoRA fine-tune of **Qwen2.5-3B-Instruct** that turns doctor–patient dialogues into structured complaint summaries for the physician, served through Ollama's OpenAI-compatible API. The whole pipeline — data, training, serving, eval — runs on a single consumer GPU, so patient dialogues never leave the machine.
 
-`Java 25` `Spring Boot 4` `React 19` `PostgreSQL 18` `Keycloak`
+`PyTorch` `QLoRA` `Hugging Face` `Ollama`
 
 </td>
+<td width="50%" valign="top">
+
+### [🦴 OsteoScreen — MLOps for Osteoporosis Risk Screening](https://github.com/AlsoTheZv3n/osteoporosi_MLOPS)
+
+How a bone-health **triage** model can be built, operated and governed to hospital-grade standards, on public NHANES data only: DVC pipeline, MLflow tracking and registry, Evidently drift monitoring, SHAP per prediction and a FHIR-shaped API. Comes with a Model Card and the Swiss regulatory framing (revDSG, MepV). Research prototype in development — not a medical device.
+
+`DVC` `MLflow` `Evidently` `SHAP` `FastAPI` `FHIR`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### [🏺 Kintsugi — Web Data That Repairs Itself](https://github.com/AlsoTheZv3n/Kintsugi)
@@ -67,63 +81,60 @@ Scraper → cleaning → versioned store → API. When a source changes its layo
 `Python` `FastAPI` `Playwright` `PostgreSQL` `LLM`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-### [🎓 EduSovereign — Intelligent Tutoring System](https://github.com/AlsoTheZv3n/school-learn-agent)
+### [🎙️ Voice IT Agent — Speech In, Action Out, Fully Local](https://github.com/AlsoTheZv3n/Voice-LLM-v1)
 
-A privacy-first tutoring system for schools, built for minors: a LangGraph teaching agent that explains and quizzes, an inspectable **Bayesian Knowledge Tracing** model per student, and a teacher view to verify and override. Isolation via Row-Level Security, PII anonymised before any LLM call, CH/EU data residency.
+A voice agent for IT support that runs end to end on one machine: microphone → **Whisper** → Qwen2.5-7B with tool calling → Piper speech output, over a FastAPI WebSocket. Runbooks are retrieved from PostgreSQL + pgvector, and the tools it may call — system info, network, services, shell — sit behind a registry. No cloud API involved.
 
-`FastAPI` `LangGraph` `pgvector` `React` `TypeScript`
-
-</td>
-<td width="50%" valign="top">
-
-### [🩺 Clinical Dialogue Summarizer](https://github.com/AlsoTheZv3n/llm-training-medical-fine-tuning)
-
-QLoRA fine-tune of **Qwen2.5-3B-Instruct** that turns doctor–patient dialogues into structured complaint summaries for the physician, served through Ollama's OpenAI-compatible API. The whole pipeline — data, training, serving, eval — runs on a single consumer GPU, so patient dialogues never leave the machine.
-
-`PyTorch` `QLoRA` `Hugging Face` `Ollama`
+`faster-whisper` `Qwen2.5-7B` `Piper` `FastAPI` `pgvector`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [🧾 TaxFlow — AI-Assisted Swiss Tax Return](https://github.com/AlsoTheZv3n/TaxFlow)
+### [⚡ LGN-IDS — Intrusion Detection Without a GPU](https://github.com/AlsoTheZv3n/lgn-ids)
 
-Prototype for the tax return of the canton of Aargau: uploaded documents run through a hybrid OCR pipeline — PdfPig → Tesseract → **Claude Vision** — and the extracted values land directly in a faithful replica of the official form. A rule-based advisor suggests optimisations.
+A *Logic Gate Network* that classifies network flows as attack or normal. After training it is nothing but logic gates, exported as C made of pure bit operations: **3.9 million flows per second on one CPU core** on UNSW-NB15 — about 1,400× the throughput of an FT-Transformer on the same hardware, at 1.4 percentage points lower accuracy. The compiled C is verified to decide exactly like the trained model on every test flow. Research prototype.
 
-`C#` `ASP.NET Core` `Claude Vision` `OCR`
+`JAX` `C` `Logic Gate Networks` `UNSW-NB15`
 
 </td>
 <td width="50%" valign="top">
 
-### [📈 Source-Verified Valuation Models](https://github.com/AlsoTheZv3n/finance-models-v1)
+### [💳 Receivables & Payment Matching for Swiss SMEs](https://github.com/AlsoTheZv3n/Debitoren--und-Zahlungsabgleich-f-r-Schweizer-KMU)
 
-Valuation models and research theses for twelve listed companies. Every figure is read at runtime from the official filing and checked twice — not a single actual value is typed by hand. Shared mechanics are separated from per-company judgement, and each workbook and PDF is rebuilt from scripts.
+Issues **Swiss QR-bills**, matches incoming payments from **camt.054** files automatically and runs a multi-level dunning process — multi-tenant from day one. Modular Spring Modulith backend, Keycloak auth, an API contract checked in CI, and Playwright E2E tests against the full Compose stack.
 
-`Python` `XBRL` `Valuation` `Reproducible Research`
+`Java 25` `Spring Boot 4` `React 19` `PostgreSQL 18` `Keycloak`
 
 </td>
 </tr>
 </table>
+
 ---
 
 ## 🌍 Open Source Contributions
 
 Fixes and features shipped into projects I don't own:
 
+<!-- OSS:START -->
+
 | Project | Contribution | |
 |---|---|---|
-| **[Dify](https://github.com/langgenius/dify/pulls?q=is%3Apr+author%3AAlsoTheZv3n+is%3Amerged)** <br/> ![](https://img.shields.io/github/stars/langgenius/dify?style=flat-square&label=%E2%98%85&color=1f6feb) | Type-safety pass across the MCP, plugin, agent-runtime and moderation layers; `TypedDict` migration for credential verification | **11 merged** |
+| **[Dify](https://github.com/langgenius/dify/pulls?q=is%3Apr+author%3AAlsoTheZv3n)** <br/> ![](https://img.shields.io/github/stars/langgenius/dify?style=flat-square&label=%E2%98%85&color=1f6feb) | Type-safety pass across the MCP, plugin, agent-runtime and moderation layers; `TypedDict` migration for credential verification | **11 merged** |
+| **[LongLink](https://github.com/xLongLink/longlink/pulls?q=is%3Apr+author%3AAlsoTheZv3n)** <br/> ![](https://img.shields.io/github/stars/xLongLink/longlink?style=flat-square&label=%E2%98%85&color=1f6feb) | Accept or decline organization invitations explicitly; support content in Stepper steps; cache the SVG favicon and cover the frontend middleware (+3 more) | **6 merged** · 2 open |
+| **[WorldWideView](https://github.com/silvertakana/worldwideview/pulls?q=is%3Apr+author%3AAlsoTheZv3n)** <br/> ![](https://img.shields.io/github/stars/silvertakana/worldwideview?style=flat-square&label=%E2%98%85&color=1f6feb) | Three Cesium hot-path wins; add ESLint baseline and CI lint job; migrate architecture deep-dive from AGENTS.md to docs/ARCHITECTURE.md (+1 more) | **4 merged** · 2 open |
 | **[Webbrain](https://github.com/webbrain-one/webbrain/pulls?q=is%3Apr+author%3AAlsoTheZv3n)** <br/> ![](https://img.shields.io/github/stars/webbrain-one/webbrain?style=flat-square&label=%E2%98%85&color=1f6feb) | `/export-with-traces` command; site adapter for Galaxus | **2 merged** |
-| **[WorldWideView](https://github.com/silvertakana/worldwideview/pulls?q=is%3Apr+author%3AAlsoTheZv3n)** <br/> ![](https://img.shields.io/github/stars/silvertakana/worldwideview?style=flat-square&label=%E2%98%85&color=1f6feb) | Three Cesium hot-path performance wins; ESLint baseline + CI lint job; dependency audit; architecture docs | **4 merged** |
-| **[Scanpy](https://github.com/scverse/scanpy/pull/4218)** (scverse) <br/> ![](https://img.shields.io/github/stars/scverse/scanpy?style=flat-square&label=%E2%98%85&color=1f6feb) | `min_cells` parameter for `dotplot` | open |
+| **[Warren](https://github.com/jayminwest/warren/pull/1255)** <br/> ![](https://img.shields.io/github/stars/jayminwest/warren?style=flat-square&label=%E2%98%85&color=1f6feb) | Probe the resolved git by absolute path | **1 merged** |
 | **[Excalidraw](https://github.com/excalidraw/excalidraw/pull/11645)** <br/> ![](https://img.shields.io/github/stars/excalidraw/excalidraw?style=flat-square&label=%E2%98%85&color=1f6feb) | Preserve text-editor focus on window blur (Alt+Tab) | open |
-| **[Infisical](https://github.com/Infisical/infisical/pulls?q=is%3Apr+author%3AAlsoTheZv3n)** <br/> ![](https://img.shields.io/github/stars/Infisical/infisical?style=flat-square&label=%E2%98%85&color=1f6feb) | PKI certificate-renewal response, distinct member counts, dotted secret references, project search filter, UI fix | 5 open |
 | **[Agno](https://github.com/agno-agi/agno/pull/7339)** <br/> ![](https://img.shields.io/github/stars/agno-agi/agno?style=flat-square&label=%E2%98%85&color=1f6feb) | `N8nTools` toolkit — n8n workflow automation for multi-agent systems | open |
+| **[Infisical](https://github.com/Infisical/infisical/pulls?q=is%3Apr+author%3AAlsoTheZv3n)** <br/> ![](https://img.shields.io/github/stars/Infisical/infisical?style=flat-square&label=%E2%98%85&color=1f6feb) | PKI certificate-renewal response, distinct member counts, dotted secret references, project search filter, UI fix | 5 open |
+
+<!-- OSS:END -->
+
+<sub>Kept current by a <a href="https://github.com/AlsoTheZv3n/AlsoTheZv3n/blob/main/scripts/update_oss.py">scheduled workflow</a> that reads my merged and open pull requests from the GitHub API.</sub>
 
 ---
 
@@ -213,6 +224,7 @@ Fixes and features shipped into projects I don't own:
 ![NinjaOne Technician](https://img.shields.io/badge/NinjaOne-Certified_Technician_%28MSP%29-1F2937?style=for-the-badge)
 
 </div>
+
 ---
 
 ## 📊 GitHub Analytics
@@ -241,7 +253,7 @@ Fixes and features shipped into projects I don't own:
 
 <br/>
 
-<a href="mailto:sweidenmann@gmail.com">sweidenmann@gmail.com</a> · <a href="https://www.linkedin.com/in/sven-weidenmann-260a16235/">LinkedIn</a> · <a href="https://huggingface.co/Zv3n">Hugging Face</a> · <a href="https://www.kaggle.com/svenweidenmann">Kaggle</a>
+<a href="mailto:sweidenmann@gmail.com">sweidenmann@gmail.com</a> · <a href="https://www.linkedin.com/in/sven-weidenmann-260a16235/">LinkedIn</a> · <a href="https://huggingface.co/Zv3n">Hugging Face</a> · <a href="https://www.kaggle.com/svenweidenmann">Kaggle</a> · <a href="https://www.klarfluss.ch">Klarfluss</a>
 
 <br/><br/>
 
