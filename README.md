@@ -44,7 +44,6 @@
 - 🏗️ Backend depth: **Java 25 / Spring Boot**, **FastAPI**, PostgreSQL + pgvector, Row-Level Security, multi-tenancy
 - 🧬 **ML & health tech** — local LLM fine-tuning for clinical dialogue, MLOps for screening models, and evidence-grounded tooling for oncology research
 - 🌍 <!-- OSS_SUMMARY:START -->**24 merged pull requests** in upstream open source — Dify, LongLink, WorldWideView, Webbrain and Warren — with open PRs at Excalidraw, Agno and Infisical<!-- OSS_SUMMARY:END -->
-- 🇨🇭 Based in Aargau, Switzerland
 
 ---
 
@@ -133,8 +132,6 @@ Fixes and features shipped into projects I don't own:
 | **[Infisical](https://github.com/Infisical/infisical/pulls?q=is%3Apr+author%3AAlsoTheZv3n)** <br/> ![](https://img.shields.io/github/stars/Infisical/infisical?style=flat-square&label=%E2%98%85&color=1f6feb) | PKI certificate-renewal response, distinct member counts, dotted secret references, project search filter, UI fix | 5 open |
 
 <!-- OSS:END -->
-
-<sub>Kept current by a <a href="https://github.com/AlsoTheZv3n/AlsoTheZv3n/blob/main/scripts/update_oss.py">scheduled workflow</a> that reads my merged and open pull requests from the GitHub API.</sub>
 
 ---
 
