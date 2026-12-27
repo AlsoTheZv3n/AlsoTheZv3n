@@ -1,0 +1,36 @@
+{
+  "min_stars": 0,
+  "open_only_min_stars": 100,
+  "exclude": [],
+  "repos": {
+    "langgenius/dify": {
+      "name": "Dify",
+      "note": "Type-safety pass across the MCP, plugin, agent-runtime and moderation layers; `TypedDict` migration for credential verification"
+    },
+    "xLongLink/longlink": {
+      "name": "LongLink"
+    },
+    "silvertakana/worldwideview": {
+      "name": "WorldWideView"
+    },
+    "webbrain-one/webbrain": {
+      "name": "Webbrain",
+      "note": "`/export-with-traces` command; site adapter for Galaxus"
+    },
+    "jayminwest/warren": {
+      "name": "Warren"
+    },
+    "excalidraw/excalidraw": {
+      "name": "Excalidraw",
+      "note": "Preserve text-editor focus on window blur (Alt+Tab)"
+    },
+    "agno-agi/agno": {
+      "name": "Agno",
+      "note": "`N8nTools` toolkit — n8n workflow automation for multi-agent systems"
+    },
+    "Infisical/infisical": {
+      "name": "Infisical",
+      "note": "PKI certificate-renewal response, distinct member counts, dotted secret references, project search filter, UI fix"
+    }
+  }
+}
