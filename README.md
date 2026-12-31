@@ -7,7 +7,7 @@
 
 <!-- Typing animation -->
 <a href="https://github.com/AlsoTheZv3n">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=1F6FEB&center=true&vCenter=true&width=760&lines=Medical+AI+Engineer+%40+Diktus+AG;Java+25+%E2%80%A2+Spring+Boot+%E2%80%A2+FastAPI+%E2%80%A2+React;Self-healing+automation+%26+AI+agents;24+merged+PRs+in+upstream+open+source;Microsoft+Certified%3A+AI-103+%E2%80%A2+AI-300+%E2%80%A2+DP-600" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=1F6FEB&center=true&vCenter=true&width=760&lines=Medical+AI+Engineer+%40+Diktus+AG;Java+25+%E2%80%A2+Spring+Boot+%E2%80%A2+FastAPI+%E2%80%A2+React;Self-healing+automation+%26+AI+agents;25+merged+PRs+in+upstream+open+source;Microsoft+Certified%3A+AI-103+%E2%80%A2+AI-300+%E2%80%A2+DP-600" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -43,7 +43,7 @@
 - 🌊 **[Klarfluss](https://www.klarfluss.ch)** (self-employed) — automation and web platforms for Swiss SMEs, from a full operations platform for a taxi company (admin, driver and customer portals, live map, Swiss QR-bill, Stripe incl. TWINT) to AI-assisted workflows for a bakery & café
 - 🏗️ Backend depth: **Java 25 / Spring Boot**, **FastAPI**, PostgreSQL + pgvector, Row-Level Security, multi-tenancy
 - 🧬 **ML & health tech** — local LLM fine-tuning for clinical dialogue, MLOps for screening models, and evidence-grounded tooling for oncology research
-- 🌍 <!-- OSS_SUMMARY:START -->**24 merged pull requests** in upstream open source — Dify, LongLink, WorldWideView, Webbrain and Warren — with open PRs at Excalidraw, Agno and Infisical<!-- OSS_SUMMARY:END -->
+- 🌍 <!-- OSS_SUMMARY:START -->**25 merged pull requests** in upstream open source — Dify, LongLink, WorldWideView, Webbrain and Warren — with open PRs at Excalidraw, Agno and Infisical<!-- OSS_SUMMARY:END -->
 
 ---
 
@@ -123,7 +123,7 @@ Fixes and features shipped into projects I don't own:
 | Project | Contribution | |
 |---|---|---|
 | **[Dify](https://github.com/langgenius/dify/pulls?q=is%3Apr+author%3AAlsoTheZv3n)** <br/> ![](https://img.shields.io/github/stars/langgenius/dify?style=flat-square&label=%E2%98%85&color=1f6feb) | Type-safety pass across the MCP, plugin, agent-runtime and moderation layers; `TypedDict` migration for credential verification | **11 merged** |
-| **[LongLink](https://github.com/xLongLink/longlink/pulls?q=is%3Apr+author%3AAlsoTheZv3n)** <br/> ![](https://img.shields.io/github/stars/xLongLink/longlink?style=flat-square&label=%E2%98%85&color=1f6feb) | Accept or decline organization invitations explicitly; support content in Stepper steps; cache the SVG favicon and cover the frontend middleware (+3 more) | **6 merged** · 2 open |
+| **[LongLink](https://github.com/xLongLink/longlink/pulls?q=is%3Apr+author%3AAlsoTheZv3n)** <br/> ![](https://img.shields.io/github/stars/xLongLink/longlink?style=flat-square&label=%E2%98%85&color=1f6feb) | Accept or decline organization invitations explicitly; support content in Stepper steps; cache the SVG favicon and cover the frontend middleware (+4 more) | **7 merged** · 1 open |
 | **[WorldWideView](https://github.com/silvertakana/worldwideview/pulls?q=is%3Apr+author%3AAlsoTheZv3n)** <br/> ![](https://img.shields.io/github/stars/silvertakana/worldwideview?style=flat-square&label=%E2%98%85&color=1f6feb) | Three Cesium hot-path wins; trigger on push to main and add dependency audit; migrate architecture deep-dive from AGENTS.md to docs/ARCHITECTURE.md (+1 more) | **4 merged** · 2 open |
 | **[Webbrain](https://github.com/webbrain-one/webbrain/pulls?q=is%3Apr+author%3AAlsoTheZv3n)** <br/> ![](https://img.shields.io/github/stars/webbrain-one/webbrain?style=flat-square&label=%E2%98%85&color=1f6feb) | `/export-with-traces` command; site adapter for Galaxus | **2 merged** |
 | **[Warren](https://github.com/jayminwest/warren/pull/1255)** <br/> ![](https://img.shields.io/github/stars/jayminwest/warren?style=flat-square&label=%E2%98%85&color=1f6feb) | Probe the resolved git by absolute path | **1 merged** |
